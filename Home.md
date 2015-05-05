@@ -52,10 +52,23 @@
 在计算机领域较少使用衬线字体，因为屏幕的PPI相比印刷的PPI低太多 (一般的计算机屏幕PPI不超过100[3]，Retina计算机屏幕的PPI不超过230[4]，而印刷所达到的DPI约为1200[3]，肉眼观察效果效果好于230PPI的计算机屏幕)，显示效果不够细腻，使得较为复杂的衬线字体给人造成不舒服的感觉；并且衬线字体端部的装饰会给人眼造成疲劳（例如高速公路的指示牌的字体一般为非衬线字体，中文windows系统随着发展也由原来的衬线字体“宋体”转变为非衬线字体“微软雅黑”）[3]。
 
 #### 举例：
+* Wiki(En)：[http://en.wikipedia.org/wiki/Times_New_Roman](http://en.wikipedia.org/wiki/Times_New_Roman) ---- 标题使用字体Georgia
 * 泰晤士报：[http://www.thetimes.co.uk/tto/news/](http://www.thetimes.co.uk/tto/news/) ---- 使用字体Georgia、Times New Roman
 * 纽约时报：[http://www.nytimes-se.com/](http://www.nytimes-se.com/) ---- 使用字体Georgia
 * 上海日报：[http://www.shanghaidaily.com/](http://www.shanghaidaily.com/) ---- 使用字体Georgia、Times New Roman
-* 华尔街日报：[http://www.wsj.com/asia](http://www.wsj.com/asia) ----使用字体chronicle ssm、georgia
+* 华尔街日报：[http://www.wsj.com/asia](http://www.wsj.com/asia) ---- 使用字体chronicle ssm、georgia
+* Alex Poole (个人博客)：[http://alexpoole.info/](http://alexpoole.info/) ---- 使用字体Bitter、Georgia
+* Forbes：[http://www.forbes.com/](http://www.forbes.com/) ---- 使用字体Georgia
+* DroidFonts：[http://www.droidfonts.com/](http://www.droidfonts.com/) ---- 使用字体Verdana
+* Rule-of-three：[http://rule-of-three.co.uk/](http://rule-of-three.co.uk/) ---- 使用字体Sorts Mill Goudy
+* Kaitbos (个人博客)：[http://kaitbos.com/](http://kaitbos.com/) ---- 使用字体Archer-Light-Pro, courier
+* Blog：[http://blog.com/](http://blog.com/) ---- 标题使用字体Georgia
+* My-Diary：[http://www.my-diary.org/](http://www.my-diary.org/) ---- 使用字体Times New Roman
+
+
+### Sans Serif 字体族 (非衬线字体族)
+
+
 
 _引用:_
 
