@@ -1,4 +1,4 @@
-* [Eight Tips for Type on the Web](http://www.fonts.com/content/learning/fyti/typographic-tips/8-tips-for-type-on-the-web)
+# [Eight Tips for Type on the Web](http://www.fonts.com/content/learning/fyti/typographic-tips/8-tips-for-type-on-the-web)
 1. clean, clear, appealing, and readable
 2. 层次感[Typographic hierarchy](http://www.fonts.com/content/learning/fyti/typographic-tips/typographic-hierarchy)
 3. 避免太小的字号
