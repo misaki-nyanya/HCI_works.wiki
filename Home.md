@@ -3,6 +3,7 @@
 ## Boot
 
 字体分类(family)->为什么会有这个分类，用途是什么->hot字体统计->为什么web上喜欢用这样的字体
+
 [Difference between Font and Typeface](http://www.zhihu.com/question/19566628)
 
 ## Font characteristics
