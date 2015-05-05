@@ -63,4 +63,6 @@ _引用:_
 
 ## Sites on hot fonts
 
+## [[Use tips on fonts|tips_on_fonts]]
+
 ## Conclusion
