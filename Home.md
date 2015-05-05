@@ -66,7 +66,7 @@ _引用:_
     [4] http://zh.wikipedia.org/wiki/Retina%E6%98%BE%E7%A4%BA%E5%B1%8F
 
 
-## Sites on hot fonts
+## [[Sites on hot fonts|sites on hot fonts]]
 
 ## [[Use tips on fonts|tips_on_fonts]]
 
