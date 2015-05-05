@@ -28,7 +28,7 @@
 [Type Classification](http://www.fonts.com/content/learning/fontology/level-1/type-anatomy/type-classifications)
 
 1. Roman 字体族
-  1. Serif 字体族
+  1. [[Serif 字体族|https://github.com/misaki-nyanya/web_font_survey/wiki#serif-%E5%AD%97%E4%BD%93%E6%97%8F-%E8%A1%AC%E7%BA%BF%E5%AD%97%E4%BD%93%E6%97%8F]]
   2. Sans-Serif 字体族
   3. Script 字体族
   4. Mimicry 字体族
