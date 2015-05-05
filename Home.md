@@ -28,7 +28,7 @@
 [Type Classification](http://www.fonts.com/content/learning/fontology/level-1/type-anatomy/type-classifications)
 
 1. Roman 字体族
-  1. Serif 字体族
+  1. Serif 字体族 [[my internal link|Serif 字体族]]
   2. Sans-Serif 字体族
   3. Script 字体族
   4. Mimicry 字体族
@@ -41,7 +41,7 @@
   2. Gothic 字体族
   3. Maru 字体族
 
-### Serif 字体族 (衬线字体族)
+### Serif 字体族 (衬线字体族) [[my internal link|Serif 字体族]]
 	
 起源于古罗马石刻拉丁字母，该族的字体主要特征在于笔画的端部存在装饰的部分。[1]
 
