@@ -52,6 +52,11 @@ NAV：Arial,Helvetica,sans-serif
 ## [Amazon](http://www.amazon.com/)
 arial,sans-serif
 ## [Offensive Security](http://www.amazon.com/)
+LOGO：空心装饰字体
+NAV：Arial,Helvetica,sans-serif
+标题：待考察，，，这货用的是图片
+正文：Arial,Helvetica,sans-serif
+重点使用不同颜色，超链接没有特殊标注，鼠标移上文本背景会发生变化
 
 ## [Quora](https://www.quora.com/)
 标题：自设logo
