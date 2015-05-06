@@ -24,6 +24,9 @@
 标题：自设logo 主体：Verdana, sans-serif 页脚：Arial, Helvetica, sans-serif
 
 ## [某卡大学](http://graphics.cs.cmu.edu/)
+* Logo：使用"Bauer Bodoni Bold BT"
+* NAV、新闻标题、时间、按钮："HelveticaNeue-CondensedBold","HelveticaNeue-Bold-Condensed","Helvetica Neue Bold Condensed","HelveticaNeue-Bold","Helvetica Neue Bold","HelveticaNeue","Helvetica Neue","Roboto Condensed","TeXGyreHerosCnBold","Helvetica","Tahoma","Geneva","Arial Narrow","Arial",sans-serif
+* 新闻正文："Adobe Garamond Pro","EB Garamond",Garamond,Baskerville,"Baskerville Old Face","Hoefler Text","Times New Roman",serif
 
 ## [某坦福](http://www.stanford.edu/)
 
