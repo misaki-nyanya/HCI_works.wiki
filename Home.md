@@ -68,6 +68,24 @@
 
 ### Sans Serif 字体族 (非衬线字体族)
 
+与Serif字体相对，该族字体的特征是在末端没有Serif字体的装饰。肉眼直观看起来这种字体比较简洁清爽，在当前常见的显示器（特别是隔行扫描显示器和低分辨率显示器）上，由于没有Serif字体的装饰部分，因此在屏幕上显示的清晰度和可读性明显好于Serif字体。[5]
+
+当前大部分Web网站、操作系统、移动设备都使用Sans Serif 字体。例如
+* Windows操作系统 ---- 在vista之前为Tahoma，vista之后为微软雅黑
+* Ubuntu操作系统 ---- Ubuntu
+* OSX操作系统 ---- Helvetica
+
+* Android操作系统 ---- Roboto
+* IOS操作系统 ---- Helvetica
+
+* Github：[https://github.com/](https://github.com/) ---- Helvetica, arial, nimbussansl, liberationsans, freesans, clean
+* Google：[https://www.google.com/](https://www.google.com/) ---- arial
+* Apple：[https://www.apple.com/](https://www.apple.com/) ---- 'Myriad Set Pro', 'Lucida Grande', 'Helvetica Neue', Helvetica, Arial, Verdana
+* Sony：[http://www.sony.com/](http://www.sony.com/) ---- 'SST W01 Roman', Helvetica, Arial
+* Watsons：[http://www.watsons.com.my/](http://www.watsons.com.my/) ---- Verdana, Arial
+* NBA：[http://www.nba.com/](http://www.nba.com/) ---- 'Helvetica Neue', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans'
+* Lovelive：[http://www.lovelive-anime.jp/worldwide/](http://www.lovelive-anime.jp/worldwide/) ---- Meiryo, Osaka, Verdana, Arial
+
 
 
 _引用:_
@@ -79,6 +97,8 @@ _引用:_
     [3] http://zh.wikipedia.org/wiki/%E6%AF%8F%E8%8B%B1%E5%AF%B8%E7%82%B9%E6%95%B0
 
     [4] http://zh.wikipedia.org/wiki/Retina%E6%98%BE%E7%A4%BA%E5%B1%8F
+
+    [5] http://en.wikipedia.org/wiki/Sans-serif
 
 
 ## [[Sites on hot fonts|sites_on_hot_fonts]]
