@@ -149,7 +149,10 @@ Tahoma
 Logo：手写体
 其他：Chivo, sans-serif
 ## [ibiblio](http://www.ibiblio.org/)
-
+副标题，菜单栏：helvetica, arial, sans-serif
+twitter块：'Helvetica Neue', Roboto, 'Segoe UI', Calibri, sans-serif;
+图注：helvetica, arial, sans-serif;
+文章：helvetica, arial, sans-serif;
 ## [tunein](http://tunein.com/)
 sans-serif??
 ## [shoutcast](http://www.shoutcast.com/)
