@@ -140,31 +140,34 @@ Arial, Helvetica, sans-serif
 其他：'Helvetica Neue', Helvetica, Arial, sans-serif
 代码：Consolas, Menlo, Monaco, 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace, sans-serif
 ## [呵呵和谐](http://www.smartserials.com/)
-### [和谐二](http://www.clean-cracks.com/)
 
+### [和谐二](http://www.clean-cracks.com/)
+Tahoma
 ## [sedo](https://sedo.com/us/?language=us)
 
 ## [某画师](http://www.lisakeene.com/)
-
+Logo：手写体
+其他：Chivo, sans-serif
 ## [ibiblio](http://www.ibiblio.org/)
 
 ## [tunein](http://tunein.com/)
-
+sans-serif??
 ## [shoutcast](http://www.shoutcast.com/)
 
 ## [acronis](http://www.acronis.com/en-us/)
-
+'Open Sans', sans-serif
 ## [trading212](http://www.acronis.com/en-us/)
 
 ## [disqus](https://disqus.com/)
-
+'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [digg](http://digg.com/)
 
 ## [usnews](http://www.usnews.com/education)
-
+arial, helvetica, clean, sans-serif
 ## [psychfiledrawer](http://psychfiledrawer.org/)
 
 ## [游戏分级](http://www.esrb.org/index-js.jsp)
+Verdana, Arial, Helvetica, sans-serif
 
 ## [艺术品贩卖](http://www.deviantart.com/)
 ### [same](http://eu.art.com/)
