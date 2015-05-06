@@ -170,50 +170,62 @@ arial, helvetica, clean, sans-serif
 Verdana, Arial, Helvetica, sans-serif
 
 ## [艺术品贩卖](http://www.deviantart.com/)
-### [same](http://eu.art.com/)
-### [same](http://www.artflakes.com/)
-### [same](http://www.saatchiart.com/)
-### [same](http://www.redbubble.com/)
-### [same](http://imagekind.com/)
-### [same](http://www.zazzle.com/)
-### [same](http://society6.com/)
 
+### [same](http://eu.art.com/)
+BebasNeueRegular, Arial, sans-serif
+### [same](http://www.artflakes.com/)
+
+### [same](http://www.saatchiart.com/)
+标题：Helvetica, sans-serif
+正文：'Crimson Text', serif
+### [same](http://www.redbubble.com/)
+
+### [same](http://imagekind.com/)
+Tips：Raleway, serif
+其他：'Noto Sans', sans-serif
+页脚：'Roboto Slab', serif
+### [same](http://www.zazzle.com/)
+
+### [same](http://society6.com/)
+其他：Helvetica, Arial, sans-serif;
+分类标题：Georgia, serif
 ## [玩火的人](http://www.mgshooters.com/)
 
 ## [资料库](http://www.ncbi.nlm.nih.gov/)
-
+arial, helvetica, clean, sans-serif
 ## [ask.fm](http://ask.fm/)
 
 ## [codeplex](http://www.codeplex.com/)
-
+'Segoe UI Light', 'Segoe UI', 'Tahoma Light', 'Arial Light', 'Helvetica Light', sans-serif
+ 小标题：Segoe-Semibold, Tahoma, Arial, Helvetica, sans-serif
 ## [a Google game ingress](https://www.ingress.com/)
 
 ## [crosswalk](https://crosswalk-project.org/)
-
+'Clear Sans', 'Avenir Next SemiBold', AvenirNext-SemiBold, Futura-Medium, Futura, 'Futura Std', 'Trebuchet MS', Helvetica, Arial, sans-serif
 ## [numpy](http://www.numpy.org/)
 
 ## [pygame](http://www.pygame.org/news.html)
-
+sans-serif
 ## [wakari](https://www.wakari.io/)
 
 ## [bitnami](https://bitnami.com/)
-
+proxima-nova, 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [pythonhosting](https://www.pythonanywhere.com/)
 
 ## [learnpython](http://www.learnpython.org/)
-
+'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [unreal engine](https://www.unrealengine.com/what-is-unreal-engine-4)
 
 ## [learn ruby online](https://pragmaticstudio.com/ruby)
-
+'Trebuchet MS', Arial, Helvitica, sans-serif
 ## [appypie](http://www.appypie.com/)
 
 ## [flac](https://xiph.org/flac/)
-
+lucida, verdana, helvetica, arial, sans-serif
 ## [learning programming online](http://www.codecademy.com/)
 
 ## [udacity](https://www.udacity.com/)
-
+'Whitney SSm A', 'Whitney SSm B', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [autodesk](http://www.autodesk.com/education/home)
 
 ## [gitforwin](http://msysgit.github.io/)
