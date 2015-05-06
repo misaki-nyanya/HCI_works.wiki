@@ -74,7 +74,7 @@ arial,sans-serif
 ## [SUSE](https://www.suse.com/)
 
 ## [PICT主页](http://www.pairwise.org/)
-
+Tahoma,Arial
 ## [theoatmeal](http://theoatmeal.com/)
 
 ## [Dr.web](http://www.drweb.com/?lng=en)
