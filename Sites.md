@@ -27,6 +27,9 @@
 
 ## [某坦福](http://www.stanford.edu/)
 
+标题：自设logo
+主体：Source Sans Pro, Arial, sans-serif
+
 ## [MSDN?](http://channel9.msdn.com/)
 
 ## [panthema](http://panthema.net/)
