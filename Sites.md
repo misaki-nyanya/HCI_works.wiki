@@ -144,7 +144,7 @@ Verdana, Arial, Helvetica, sans-serif
 ### [和谐二](http://www.clean-cracks.com/)
 Tahoma
 ## [sedo](https://sedo.com/us/?language=us)
-
+'Droid Sans', sans-serif
 ## [某画师](http://www.lisakeene.com/)
 Logo：手写体
 其他：Chivo, sans-serif
