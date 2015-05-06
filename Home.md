@@ -58,19 +58,23 @@
 * 上海日报：[http://www.shanghaidaily.com/](http://www.shanghaidaily.com/) ---- 使用字体Georgia、Times New Roman
 * 华尔街日报：[http://www.wsj.com/asia](http://www.wsj.com/asia) ---- 使用字体chronicle ssm、georgia
 * Alex Poole (个人博客)：[http://alexpoole.info/](http://alexpoole.info/) ---- 使用字体Bitter、Georgia
+* Apache基金会：[http://www.apache.org/](http://www.apache.org/) ---- 正文使用字体'Droid Serif', Georgia, 'Times New Roman', Times
 * Forbes：[http://www.forbes.com/](http://www.forbes.com/) ---- 使用字体Georgia
 * DroidFonts：[http://www.droidfonts.com/](http://www.droidfonts.com/) ---- 使用字体Verdana
 * Rule-of-three：[http://rule-of-three.co.uk/](http://rule-of-three.co.uk/) ---- 使用字体Sorts Mill Goudy
 * Kaitbos (个人博客)：[http://kaitbos.com/](http://kaitbos.com/) ---- 使用字体Archer-Light-Pro, courier
 * Blog：[http://blog.com/](http://blog.com/) ---- 标题使用字体Georgia
 * My-Diary：[http://www.my-diary.org/](http://www.my-diary.org/) ---- 使用字体Times New Roman
+* Cartier：[http://www.cartier.com/](http://www.cartier.com/) ----  部分内容使用字体Georgia, Palatino, 'Palatino Linotype', Times, 'Times New Roman'
 
 
 ### Sans Serif 字体族 (非衬线字体族)
 
 与Serif字体相对，该族字体的特征是在末端没有Serif字体的装饰。肉眼直观看起来这种字体比较简洁清爽，在当前常见的显示器（特别是隔行扫描显示器和低分辨率显示器）上，由于没有Serif字体的装饰部分，因此在屏幕上显示的清晰度和可读性明显好于Serif字体。[5]
 
-当前大部分Web网站、操作系统、移动设备都使用Sans Serif 字体。例如
+当前大部分Web网站、操作系统、移动设备都使用Sans Serif 字体。
+
+#### 举例：
 * Windows操作系统 ---- 在vista之前为Tahoma，vista之后为Segoe UI
 * Ubuntu操作系统 ---- Ubuntu
 * OSX操作系统 ---- Helvetica
@@ -87,8 +91,17 @@
 * Watsons：[http://www.watsons.com.my/](http://www.watsons.com.my/) ---- Verdana, Arial
 * NBA：[http://www.nba.com/](http://www.nba.com/) ---- 'Helvetica Neue', 'Helvetica Neue', Helvetica, Arial, 'Liberation Sans'
 * Lovelive：[http://www.lovelive-anime.jp/worldwide/](http://www.lovelive-anime.jp/worldwide/) ---- Meiryo, Osaka, Verdana, Arial
+* E-Hentai：[http://e-hentai.org/](http://e-hentai.org/) ---- 'trebuchet ms', arial, helvetica
 
+### Script 字体族
 
+类似于手写体，一般而言易读性比衬线/非衬线字体差，由于艺术性较强，一般用作Logo
+
+#### 举例：
+* Coca-cola ---- Logo字体Coca-Cola
+* Cartier ---- Logo字体类似于Shelley Script
+* Unilever ---- Logo字体类似于Olivier
+* Disney ---- Logo字体Waltograph
 
 _引用:_
 
