@@ -159,58 +159,64 @@ sans-serif??
 'Open Sans', helvetica, sans-serif;
 ## [acronis](http://www.acronis.com/en-us/)
 'Open Sans', sans-serif
-## [trading212](http://www.acronis.com/en-us/)
-
+## [trading212](https://www.trading212.com/en/)
+Roboto, Verdana, Arial, sans-serif;
 ## [disqus](https://disqus.com/)
 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [digg](http://digg.com/)
-
+菜单栏1，标题：lft-etica, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+菜单栏2，文章，页脚：source-sans-pro, 'Helvetica Neue', sans-serif;
 ## [usnews](http://www.usnews.com/education)
 arial, helvetica, clean, sans-serif
 ## [psychfiledrawer](http://psychfiledrawer.org/)
-
+Arial, Helvetica, sans-serif;
 ## [游戏分级](http://www.esrb.org/index-js.jsp)
 Verdana, Arial, Helvetica, sans-serif
 
 ## [艺术品贩卖](http://www.deviantart.com/)
-
+菜单栏1，登录：Verdana, sans-serif;
+菜单栏2：'Helvetica Neue', Arial, sans-serif;
+标签，文章：Verdana, Helvetica, sans-serif;
+日期，用户名，标题：'Trebuchet MS', sans-serif;
 ### [same](http://eu.art.com/)
 BebasNeueRegular, Arial, sans-serif
 ### [same](http://www.artflakes.com/)
-
+'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', ' Lucida Sans', Arial, sans-serif;
 ### [same](http://www.saatchiart.com/)
 标题：Helvetica, sans-serif
 正文：'Crimson Text', serif
-### [same](http://www.redbubble.com/)
-
 ### [same](http://imagekind.com/)
 Tips：Raleway, serif
 其他：'Noto Sans', sans-serif
 页脚：'Roboto Slab', serif
 ### [same](http://www.zazzle.com/)
-
+菜单栏，搜索：Virgo, Georgia, Arial, Verdana, Helvetica, sans-serif;
+提示，文章：Arial, Verdana, Helvetica, sans-serif;
 ### [same](http://society6.com/)
 其他：Helvetica, Arial, sans-serif;
 分类标题：Georgia, serif
 ## [玩火的人](http://www.mgshooters.com/)
-
+'Carrois Gothic', sans-serif;
 ## [资料库](http://www.ncbi.nlm.nih.gov/)
 arial, helvetica, clean, sans-serif
 ## [ask.fm](http://ask.fm/)
-
+Arial, Helvetica, sans-serif;
 ## [codeplex](http://www.codeplex.com/)
 'Segoe UI Light', 'Segoe UI', 'Tahoma Light', 'Arial Light', 'Helvetica Light', sans-serif
  小标题：Segoe-Semibold, Tahoma, Arial, Helvetica, sans-serif
 ## [a Google game ingress](https://www.ingress.com/)
-
+标题1：coda_regular, sans-serif;
+文章1：'PT Sans', sans-serif;
+文章2，标题2：Coda, sans-serif;
 ## [crosswalk](https://crosswalk-project.org/)
 'Clear Sans', 'Avenir Next SemiBold', AvenirNext-SemiBold, Futura-Medium, Futura, 'Futura Std', 'Trebuchet MS', Helvetica, Arial, sans-serif
 ## [numpy](http://www.numpy.org/)
-
+标题：'Trebuchet MS', sans-serif;
+文章，超链接：'Open Sans', sans-serif;
 ## [pygame](http://www.pygame.org/news.html)
 sans-serif
 ## [wakari](https://www.wakari.io/)
-
+'Helvetica Neue', Helvetica, Arial, sans-serif;
 ## [bitnami](https://bitnami.com/)
 proxima-nova, 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [pythonhosting](https://www.pythonanywhere.com/)
