@@ -135,7 +135,7 @@ Arial, Helvetica, sans-serif
 ## [collegerguide](http://www.collegerguide.com/)
 'Lucida Sans Unicode', 'Lucida Grande', sans-serif
 ## [worldcosplay](http://worldcosplay.net/en)
-
+主体："Helvetica Neue", Helvetica, Arial, "Hiragino Sans GB", "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", "noto sans", "source Han Sans", "Microsoft JhengHei", "微軟正黑體", sans-serif
 ## [stackoverflow](http://stackoverflow.com/)
 其他：'Helvetica Neue', Helvetica, Arial, sans-serif
 代码：Consolas, Menlo, Monaco, 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace, sans-serif
