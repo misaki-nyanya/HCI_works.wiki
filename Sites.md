@@ -106,7 +106,8 @@ Verdana, Geneva, Arial, Helvetica, Sans-serif
 ## [hotelworld](http://www.hostelworld.com/)
 
 ## [helpx](http://www.helpx.net/index.asp)
-
+表格：Verdana, Arial, Helvetica, sans-serif
+主体：Arial, Verdana, Helvetica, sans-serif
 ## [collegerguide](http://www.collegerguide.com/)
 
 ## [worldcosplay](http://worldcosplay.net/en)
