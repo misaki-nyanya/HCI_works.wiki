@@ -2,6 +2,10 @@
 标题和正文全部使用sans-serif，使用平台默认的sans-serif字体。重点部分进行加粗，引用部分使用斜体，超链接使用深蓝色。
 ## [Coursera](https://www.coursera.org/)
 
+
+* sofiapro-light',Arial,sans-serif
+* Helvetica Neue",Helvetica,Arial,sans-serif
+
 ## [Brown University](http://cs.brown.edu/)
 
 ## [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
