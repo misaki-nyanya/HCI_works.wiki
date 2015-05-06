@@ -82,7 +82,8 @@ Verdana, Geneva, Arial, Helvetica, Sans-serif
 ## [摩托罗拉](http://www.motorola.com/us/home)
 
 ## [在线数学式解析](https://www.mathway.com/)
-
+主体：'Segoe UI','Lucida Grande',Tahoma,Arial
+输入：MathJax_Main
 ## [Oracle](https://www.mathway.com/)
 
 ## [沙发客](http://www.couchsurfing.org/)
