@@ -140,7 +140,7 @@ Arial, Helvetica, sans-serif
 其他：'Helvetica Neue', Helvetica, Arial, sans-serif
 代码：Consolas, Menlo, Monaco, 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace, sans-serif
 ## [呵呵和谐](http://www.smartserials.com/)
-
+Verdana, Arial, Helvetica, sans-serif
 ### [和谐二](http://www.clean-cracks.com/)
 Tahoma
 ## [sedo](https://sedo.com/us/?language=us)
