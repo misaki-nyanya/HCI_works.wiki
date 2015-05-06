@@ -103,6 +103,18 @@
 * Unilever ---- Logo字体类似于Olivier
 * Disney ---- Logo字体Waltograph
 
+### Mimicry 字体族
+
+装饰用字体，一般表示罗马字符表中引自其他书写系统的字符，很少在计算机领域出现。
+
+### Blackletter 字体族
+
+最早用于印刷的字体族，通常也被人们称作哥特体，现在有些Logo使用这种字体。
+
+#### 举例：
+
+* 纽约时报：[http://www.nytimes-se.com/](http://www.nytimes-se.com/) ---- 标题使用字体Old English Text
+
 _引用:_
 
     [1] http://en.wikipedia.org/wiki/Typeface
