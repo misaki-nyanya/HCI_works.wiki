@@ -115,6 +115,26 @@
 
 * 纽约时报：[http://www.nytimes-se.com/](http://www.nytimes-se.com/) ---- 标题使用字体Old English Text
 
+
+### Monospaced 字体族
+
+等宽字体，每个字符的宽度相等，最早出现于打字机时代（因为打字机每打一个字只能移动固定的距离）。
+
+常见于ASCII艺术(字符画)和代码。
+
+#### 举例：
+* Stack Over Flow：http://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-an-unsorted-array ---- 代码区域使用Consolas, Menlo, Monaco, 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New'
+* 常见的IDE或代码编辑工具如：eclipse(使用monospace)、visual studio(使用Consolas)、xcode(使用menlo)在代码编辑区域使用等宽字体
+* 一个ACSII艺术网站：http://www.textfiles.com/art/ 使用pre标签包裹字符画的部分，使用当前平台默认的等宽字体
+
+### Effect 字体族
+
+应用于已有字体的效果字体，例如阴影、空心、描边等。
+
+### CJK 字体族（中日韩）
+
+
+
 _引用:_
 
     [1] http://en.wikipedia.org/wiki/Typeface
