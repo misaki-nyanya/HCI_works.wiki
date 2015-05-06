@@ -220,31 +220,45 @@ sans-serif
 ## [bitnami](https://bitnami.com/)
 proxima-nova, 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [pythonhosting](https://www.pythonanywhere.com/)
-
+菜单栏：Helvetica, Arial, sans-serif;
+标题：'Trebuchet MS', Helvetica, Arial, sans-serif;
+文章：'Helvetica Neue', Helvetica, Arial, sans-serif;
 ## [learnpython](http://www.learnpython.org/)
 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [unreal engine](https://www.unrealengine.com/what-is-unreal-engine-4)
-
+菜单栏，声明：eurostile;
+标题：'Open Sans', helvetica, sans-serif;
+站点地图：'Lucida Grande', 'Lucida Sans Unicode', Helvetica, Arial, Verdana, sans-serif;
 ## [learn ruby online](https://pragmaticstudio.com/ruby)
 'Trebuchet MS', Arial, Helvitica, sans-serif
 ## [appypie](http://www.appypie.com/)
-
+菜单栏：'Open Sans', sans-serif;
+按钮，文章，页脚：GillSansMTRegular;
+标题1：MyriadProRegular, Arial, Helvetica, sans-serif;
+标题2：Gotham, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+客服：Verdana, Geneva, sans-serif;
 ## [flac](https://xiph.org/flac/)
 lucida, verdana, helvetica, arial, sans-serif
-## [learning programming online](http://www.codecademy.com/)
-
+## [codecademy](http://www.codecademy.com/)
+Oxygen, sans-serif;
 ## [udacity](https://www.udacity.com/)
 'Whitney SSm A', 'Whitney SSm B', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [autodesk](http://www.autodesk.com/education/home)
-
+搜索，菜单，站点地图：FrutigerNextW04-Regular;
+标题：'Frutiger Next W04 Light';
+小标题：FrutigerNextW04-Medium;
+备注文章：FrutigerNextW04-Italic;
 ## [gitforwin](http://msysgit.github.io/)
 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [rawgit](https://rawgit.com/)
-
+'Open Sans', Helvetica, sans-serif;
 ## [heroku](https://rawgit.com/)
 'Open Sans', Helvetica, sans-serif
 ## [quantcast](https://www.quantcast.com/)
-
+主体：Helvetica, Arial, sans-serif;
+图表标题：'Helvetica Neue', arial, sans-serif;
+引用：Georgia, serif;
+标签：HelveticaNeue-CondensedBold, 'Helvetica Neue', helvetica, arial, 'sans serif';
 ## [nitrous](https://pro.nitrous.io/?l=1)
 标题：Montserrat, 'Helvetica Neue', Helvetica, Arial, sans-serif
 其他：'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif
