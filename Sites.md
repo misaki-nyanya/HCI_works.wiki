@@ -96,7 +96,8 @@ Verdana, Geneva, Arial, Helvetica, Sans-serif
 ## [某教育机构](http://www.anl.gov/education/learning-center/classroom-resources)
 
 ## [soundscloud](https://soundcloud.com/)
-
+菜单栏，页脚："Lucida Grande","Lucida Sans Unicode","Lucida Sans",Garuda,Verdana,Tahoma,sans-serif
+标题，主体："Interstate","Lucida Grande","Lucida Sans Unicode","Lucida Sans",Garuda,Verdana,Tahoma,sans-serif
 ## [ted](http://www.ted.com/)
 
 ## [utorrent](http://www.utorrent.com/)
