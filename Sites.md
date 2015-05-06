@@ -229,11 +229,13 @@ lucida, verdana, helvetica, arial, sans-serif
 ## [autodesk](http://www.autodesk.com/education/home)
 
 ## [gitforwin](http://msysgit.github.io/)
-
+'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [rawgit](https://rawgit.com/)
 
 ## [heroku](https://rawgit.com/)
-
+'Open Sans', Helvetica, sans-serif
 ## [quantcast](https://www.quantcast.com/)
 
 ## [nitrous](https://pro.nitrous.io/?l=1)
+标题：Montserrat, 'Helvetica Neue', Helvetica, Arial, sans-serif
+其他：'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif
