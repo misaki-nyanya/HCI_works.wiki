@@ -9,6 +9,15 @@
 * Helvetica Neue,Helvetica,Arial,sans-serif
 
 ## [Brown University](http://cs.brown.edu/)
+* 标题使用"Bree Serif","Georgia",serif
+* NAV使用"Open Sans Semibold",Ariel,Helvetica,sans-serif
+* 新闻头条混合使用"Bree Serif","Georgia",serif + "Open Sans Regular",Ariel,Helvetica,sans-serif
+* 其他新闻标题、板块大标题使用"Bree Serif",Georgia,serif
+* 新闻内容、版块内容使用"Open Sans",Ariel,Helvetica,sans-serif
+* 页脚使用"Bree Serif",Georgia,serif
+* 功能性按钮（登录、搜索等）使用"Open Sans",Ariel,Helvetica,sans-serif
+
+* 重点部分进行加粗，超链接没有特殊标注，但当鼠标移上会出现下划线
 
 ## [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
 
