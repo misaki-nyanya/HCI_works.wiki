@@ -71,7 +71,7 @@
 与Serif字体相对，该族字体的特征是在末端没有Serif字体的装饰。肉眼直观看起来这种字体比较简洁清爽，在当前常见的显示器（特别是隔行扫描显示器和低分辨率显示器）上，由于没有Serif字体的装饰部分，因此在屏幕上显示的清晰度和可读性明显好于Serif字体。[5]
 
 当前大部分Web网站、操作系统、移动设备都使用Sans Serif 字体。例如
-* Windows操作系统 ---- 在vista之前为Tahoma，vista之后为微软雅黑
+* Windows操作系统 ---- 在vista之前为Tahoma，vista之后为Segoe UI
 * Ubuntu操作系统 ---- Ubuntu
 * OSX操作系统 ---- Helvetica
 
