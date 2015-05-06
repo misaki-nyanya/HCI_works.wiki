@@ -28,6 +28,8 @@
 * NAV、新闻标题、时间、按钮："HelveticaNeue-CondensedBold","HelveticaNeue-Bold-Condensed","Helvetica Neue Bold Condensed","HelveticaNeue-Bold","Helvetica Neue Bold","HelveticaNeue","Helvetica Neue","Roboto Condensed","TeXGyreHerosCnBold","Helvetica","Tahoma","Geneva","Arial Narrow","Arial",sans-serif
 * 新闻正文："Adobe Garamond Pro","EB Garamond",Garamond,Baskerville,"Baskerville Old Face","Hoefler Text","Times New Roman",serif
 
+* 重点部分进行加粗，超链接为不同于周围文本的其他颜色，且当鼠标移上会变色
+
 ## [某坦福](http://www.stanford.edu/)
 
 标题：自设logo
@@ -42,9 +44,6 @@
 ## [honeypot](http://www.honeynet.org/)
 
 ## [Amazon](http://www.amazon.com/)
-
-标题：自设logo
-主体：arial,sans-serif
 
 ## [Offensive Security](http://www.amazon.com/)
 
