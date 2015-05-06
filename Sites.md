@@ -69,7 +69,8 @@ arial,sans-serif
 ## [EA](http://careers.ea.com/)
 
 ## [某实验室](http://iacl.ece.jhu.edu/Index.php)
-
+菜单栏：Times, "Times New Roman"
+搜索：默认字体
 ## [SUSE](https://www.suse.com/)
 
 ## [PICT主页](http://www.pairwise.org/)
