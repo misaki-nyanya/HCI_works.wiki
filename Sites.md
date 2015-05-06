@@ -1,9 +1,23 @@
-# [Wiki](http://en.wikipedia.org/wiki/Main_Page)
+## [Wiki](http://en.wikipedia.org/wiki/Main_Page)
 
-# [Coursera](https://www.coursera.org/)
+## [Coursera](https://www.coursera.org/)
 
-# [Brown University](http://cs.brown.edu/)
+## [Brown University](http://cs.brown.edu/)
 
-# [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
+## [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
 
-#
+## [某卡大学](http://graphics.cs.cmu.edu/)
+
+## [某坦福](http://www.stanford.edu/)
+
+## [MSDN?](http://channel9.msdn.com/)
+
+## [panthema](http://panthema.net/)
+
+## [honeypot](http://www.honeynet.org/)
+
+## [Amazon](http://www.amazon.com/)
+
+## [Offensive Security](http://www.amazon.com/)
+
+## [Quora](https://www.quora.com/)
