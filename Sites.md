@@ -156,7 +156,7 @@ twitter块：'Helvetica Neue', Roboto, 'Segoe UI', Calibri, sans-serif;
 ## [tunein](http://tunein.com/)
 sans-serif??
 ## [shoutcast](http://www.shoutcast.com/)
-
+'Open Sans', helvetica, sans-serif;
 ## [acronis](http://www.acronis.com/en-us/)
 'Open Sans', sans-serif
 ## [trading212](http://www.acronis.com/en-us/)
