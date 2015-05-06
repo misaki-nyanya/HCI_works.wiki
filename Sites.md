@@ -63,68 +63,82 @@ NAV：Arial,Helvetica,sans-serif
 主体：Helvetica Neue,Helvetica,Arial,sans-serif
 账号备注，回答内容：Georgia,Times,"Times New Roman",serif
 ## [奇怪的网站](http://doujinfile.org/)
+标题：Georgia, 'Times New Roman', Times, serif
+NAV、正文：Tahoma, Arial, Helvetica, sans-serif
+网站标题使用阴影
+文章标题使用白色描边和阴影
+超链接颜色不同，鼠标移上会变色
 
 ## [一个讲义](http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
 默认字体
 ### [同上，某大学](http://www.ics.uci.edu/)
-
+标题：使用某种sans-serif
+其他：Tahoma, sans-serif;
 ## [edx](https://www.edx.org/)
 搜索框：sans-serif
 其他全部："Open Sans",Arial,Helvetica,sans-serif
 ## [某工作室招聘](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
-
+某工作室招聘
+全部使用：Roboto, sans-serif
+重点加粗
 ## [Redhat](http://jobs.redhat.com/)
 菜单栏：Helvetica, Arial,sans-serif
 搜索：helvetica
 超链接：Helvetica, Arial
 ## [EA](http://careers.ea.com/)
-
+标题、NAV、链接：locator-web, sans-serif, arial, helvetica
+正文：arial, sans-serif
 ## [某实验室](http://iacl.ece.jhu.edu/Index.php)
 菜单栏：Times, "Times New Roman"
 搜索：默认字体
 ## [SUSE](https://www.suse.com/)
-
+NAV：Helvetica, Arial, sans-serif
+新闻标题：omnes-pro-1, omnes-pro-2, Helvetica, Arial, sans-serif
+正文：Arial, Helvetica, sans-serif
 ## [PICT主页](http://www.pairwise.org/)
 Tahoma,Arial
 ## [theoatmeal](http://theoatmeal.com/)
-
+minion-pro, Georgia, 'Times New Roman', Times, serif;
 ## [Dr.web](http://www.drweb.com/?lng=en)
 Verdana, Geneva, Arial, Helvetica, Sans-serif
 ## [摩托罗拉](http://www.motorola.com/us/home)
-
+'Open Sans', sans-serif
 ## [在线数学式解析](https://www.mathway.com/)
 主体：'Segoe UI','Lucida Grande',Tahoma,Arial
 输入：MathJax_Main
 ## [Oracle](https://www.mathway.com/)
-
+Arial, Helvetica, sans-serif;
 ## [沙发客](http://www.couchsurfing.org/)
 登录：Lato, "Proxima Nova", Gotham, Geneva, Arial, sans-serif
 文章：Verdana, Helvetica, Arial, sans-serif
 ## [兔司机](http://www.clubtuzki.com/)
-
+Georgia, serif
 ## [P站](http://www.pixiv.net/)
 主体："Helvetica Neue","arial","Hiragino Kaku Gothic ProN", Meiryo, sans-serif
 ## [某教育机构](http://www.anl.gov/education/learning-center/classroom-resources)
-
+Top NAV：ProximaNovaBold
+Left NAV：ProximaNovaSemibold
+正文：ProximaNovaRegular
 ## [soundscloud](https://soundcloud.com/)
 菜单栏，页脚："Lucida Grande","Lucida Sans Unicode","Lucida Sans",Garuda,Verdana,Tahoma,sans-serif
 标题，主体："Interstate","Lucida Grande","Lucida Sans Unicode","Lucida Sans",Garuda,Verdana,Tahoma,sans-serif
 ## [ted](http://www.ted.com/)
-
+'Helvetica Neue Custom', 'Helvetica Neue', Helvetica, Arial, sans-serif
 ## [utorrent](http://www.utorrent.com/)
 菜单栏，标题："Open Sans","HelveticaNeue-Light","Helvetica Neue Light","Helvetica Neue",Helvetica,Arial,"Lucida Grande",sans-serif
 小标题，文章："Open Sans","Helvetica Neue",Helvetica,Arial,"Lucida Grande",sans-serif
 ## [hotelworld](http://www.hostelworld.com/)
-
+Arial, Helvetica, sans-serif
 ## [helpx](http://www.helpx.net/index.asp)
 表格：Verdana, Arial, Helvetica, sans-serif
 主体：Arial, Verdana, Helvetica, sans-serif
 ## [collegerguide](http://www.collegerguide.com/)
-
+'Lucida Sans Unicode', 'Lucida Grande', sans-serif
 ## [worldcosplay](http://worldcosplay.net/en)
 
 ## [stackoverflow](http://stackoverflow.com/)
-
+其他：'Helvetica Neue', Helvetica, Arial, sans-serif
+代码：Consolas, Menlo, Monaco, 'Lucida Console', 'Liberation Mono', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', 'Courier New', monospace, sans-serif
 ## [呵呵和谐](http://www.smartserials.com/)
 ### [和谐二](http://www.clean-cracks.com/)
 
