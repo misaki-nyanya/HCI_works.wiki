@@ -141,4 +141,20 @@
 
 ## [appypie](http://www.appypie.com/)
 
-##
+## [flac](https://xiph.org/flac/)
+
+## [learning programming online](http://www.codecademy.com/)
+
+## [udacity](https://www.udacity.com/)
+
+## [autodesk](http://www.autodesk.com/education/home)
+
+## [gitforwin](http://msysgit.github.io/)
+
+## [rawgit](https://rawgit.com/)
+
+## [heroku](https://rawgit.com/)
+
+## [quantcast](https://www.quantcast.com/)
+
+## [nitrous](https://pro.nitrous.io/?l=1)
