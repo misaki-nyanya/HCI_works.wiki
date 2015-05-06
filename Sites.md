@@ -94,3 +94,27 @@
 
 ## [disqus](https://disqus.com/)
 
+## [digg](http://digg.com/)
+
+## [usnews](http://www.usnews.com/education)
+
+## [psychfiledrawer](http://psychfiledrawer.org/)
+
+## [游戏分级](http://www.esrb.org/index-js.jsp)
+
+## [艺术品贩卖](http://www.deviantart.com/)
+### [same](http://eu.art.com/)
+### [same](http://www.artflakes.com/)
+### [same](http://www.saatchiart.com/)
+### [same](http://www.redbubble.com/)
+### [same](http://imagekind.com/)
+### [same](http://www.zazzle.com/)
+### [same](http://society6.com/)
+
+## [玩火的人](http://www.mgshooters.com/)
+
+## [资料库](http://www.ncbi.nlm.nih.gov/)
+
+## [ask.fm](http://ask.fm/)
+
+## [codeplex](http://www.codeplex.com/)
