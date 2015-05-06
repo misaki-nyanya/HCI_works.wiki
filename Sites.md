@@ -12,7 +12,7 @@
 
 ## [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
 
-标题：自设logo 主体：Verdana, sans-serif
+标题：自设logo 主体：Verdana, sans-serif 页脚：Arial, Helvetica, sans-serif
 
 ## [某卡大学](http://graphics.cs.cmu.edu/)
 
