@@ -28,3 +28,14 @@
 ### [同上，某大学](http://www.ics.uci.edu/)
 
 ## [edx](http://www.ics.uci.edu/)
+
+## [某工作室招聘](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
+
+## [Redhat](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
+
+## [EA](http://careers.ea.com/)
+
+## [某实验室](http://iacl.ece.jhu.edu/Index.php)
+
+## [SUSE](https://www.suse.com/)
+
