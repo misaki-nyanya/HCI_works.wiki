@@ -12,6 +12,8 @@
 
 ## [The Chinese University of Hongkong](http://www.cse.cuhk.edu.hk/v7/en/index.html)
 
+标题：自设logo 主体：Verdana, sans-serif
+
 ## [某卡大学](http://graphics.cs.cmu.edu/)
 
 ## [某坦福](http://www.stanford.edu/)
