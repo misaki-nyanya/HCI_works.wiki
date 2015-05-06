@@ -19,3 +19,15 @@
   * Script, Brushed, Brushed Script, Calligraphic, Casual, Display, Handwritten, Retro
 9. Montserrat
   * Sans Serif, Paragraph, Sans, Geometric, Vintage
+
+
+# [Google Fonts](https://www.google.com/fonts#Analytics:total)
+1. Open Sans
+2. Roboto
+3. Oswald
+4. Lato
+5. Droid Sans
+6. Slabo 27px
+7. PT Sans
+8. Open Sans Condensed
+9. Roboto Condensed
