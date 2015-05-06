@@ -62,8 +62,10 @@ arial,sans-serif
 其他全部："Open Sans",Arial,Helvetica,sans-serif
 ## [某工作室招聘](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
 
-## [Redhat](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
-
+## [Redhat](http://jobs.redhat.com/)
+菜单栏：Helvetica, Arial,sans-serif
+搜索：helvetica
+超链接：Helvetica, Arial
 ## [EA](http://careers.ea.com/)
 
 ## [某实验室](http://iacl.ece.jhu.edu/Index.php)
