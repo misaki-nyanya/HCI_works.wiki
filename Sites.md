@@ -42,3 +42,29 @@
 ## [PICT主页](http://www.pairwise.org/)
 
 ## [theoatmeal](http://theoatmeal.com/)
+
+## [Dr.web](http://www.drweb.com/?lng=en)
+
+## [摩托罗拉](http://www.motorola.com/us/home)
+
+## [在线数学式解析](https://www.mathway.com/)
+
+## [Oracle](https://www.mathway.com/)
+
+## [沙发客](http://www.couchsurfing.org/)
+
+## [兔司机](http://www.clubtuzki.com/)
+
+## [P站](http://www.pixiv.net/)
+
+## [某教育机构](http://www.anl.gov/education/learning-center/classroom-resources)
+
+## [soundscloud](https://soundcloud.com/)
+
+## [ted](http://www.ted.com/)
+
+## [utorrent](http://www.utorrent.com/)
+
+## [hotelworld](http://www.hostelworld.com/)
+
+## []
