@@ -79,6 +79,7 @@
 * IOS操作系统 ---- Helvetica
 
 * Github：[https://github.com/](https://github.com/) ---- Helvetica, arial, nimbussansl, liberationsans, freesans, clean
+* Travis CI：[https://travis-ci.org/](https://travis-ci.org/) ---- 'Source Sans Pro', Helvetica
 * Microsoft：[https://www.microsoft.com/en-us/default.aspx](https://www.microsoft.com/en-us/default.aspx) ---- wf_segoe-ui_light, 'Segoe UI Light', 'Segoe WP Light', wf_segoe-ui_normal, 'Segoe UI', Segoe, 'Segoe WP', Tahoma, Verdana, Arial
 * Google：[https://www.google.com/](https://www.google.com/) ---- arial
 * Apple：[https://www.apple.com/](https://www.apple.com/) ---- 'Myriad Set Pro', 'Lucida Grande', 'Helvetica Neue', Helvetica, Arial, Verdana
