@@ -21,3 +21,10 @@
 ## [Offensive Security](http://www.amazon.com/)
 
 ## [Quora](https://www.quora.com/)
+
+## [奇怪的网站](http://doujinfile.org/)
+
+## [一个讲义](http://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm)
+### [同上，某大学](http://www.ics.uci.edu/)
+
+## [edx](http://www.ics.uci.edu/)
