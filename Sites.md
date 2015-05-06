@@ -57,8 +57,9 @@ arial,sans-serif
 默认字体
 ### [同上，某大学](http://www.ics.uci.edu/)
 
-## [edx](http://www.ics.uci.edu/)
-
+## [edx](https://www.edx.org/)
+搜索框：sans-serif
+其他全部："Open Sans",Arial,Helvetica,sans-serif
 ## [某工作室招聘](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
 
 ## [Redhat](https://www.bungie.net/en/AboutUs#page=careers&job=10099)
