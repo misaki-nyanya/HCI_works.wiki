@@ -39,3 +39,6 @@
 
 ## [SUSE](https://www.suse.com/)
 
+## [PICT主页](http://www.pairwise.org/)
+
+## [theoatmeal](http://theoatmeal.com/)
