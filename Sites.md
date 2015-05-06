@@ -78,7 +78,7 @@ Tahoma,Arial
 ## [theoatmeal](http://theoatmeal.com/)
 
 ## [Dr.web](http://www.drweb.com/?lng=en)
-
+Verdana, Geneva, Arial, Helvetica, Sans-serif
 ## [摩托罗拉](http://www.motorola.com/us/home)
 
 ## [在线数学式解析](https://www.mathway.com/)
