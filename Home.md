@@ -25,7 +25,7 @@
 
 6. Surface Texture
 
-## Typefaces
+## [Typefaces](http://en.wikipedia.org/wiki/Typeface#Types_of_typefaces)
 
 [Type Classification](http://www.fonts.com/content/learning/fontology/level-1/type-anatomy/type-classifications)
 
