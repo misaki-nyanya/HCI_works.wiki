@@ -118,3 +118,27 @@
 ## [ask.fm](http://ask.fm/)
 
 ## [codeplex](http://www.codeplex.com/)
+
+## [a Google game ingress](https://www.ingress.com/)
+
+## [crosswalk](https://crosswalk-project.org/)
+
+## [numpy](http://www.numpy.org/)
+
+## [pygame](http://www.pygame.org/news.html)
+
+## [wakari](https://www.wakari.io/)
+
+## [bitnami](https://bitnami.com/)
+
+## [pythonhosting](https://www.pythonanywhere.com/)
+
+## [learnpython](http://www.learnpython.org/)
+
+## [unreal engine](https://www.unrealengine.com/what-is-unreal-engine-4)
+
+## [learn ruby online](https://pragmaticstudio.com/ruby)
+
+## [appypie](http://www.appypie.com/)
+
+##
