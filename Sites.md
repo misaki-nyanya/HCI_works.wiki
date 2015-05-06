@@ -36,12 +36,18 @@
 主体：Source Sans Pro, Arial, sans-serif
 
 ## [MSDN?](http://channel9.msdn.com/)
+NAV：Arial,Helvetica,sans-serif
+主体：Calibri,"Trebuchet MS","Lucida Grande","Lucida Sans Unicode","Lucida Sans",Verdana,Arial,sans-serif
+超链接颜色不同，而且鼠标移上会变色+下划线
 
 ## [panthema](http://panthema.net/)
 标题：Arial,sans-serif
 主体，页脚：DejaVu Serif,Times,serif
 菜单栏：Arial,sans-serif
+
 ## [honeypot](http://www.honeynet.org/)
+全部使用：Verdana,sans-serif
+重点加粗，超链接颜色不同，而且鼠标移上会变色+下划线
 
 ## [Amazon](http://www.amazon.com/)
 arial,sans-serif
